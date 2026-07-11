@@ -8,6 +8,8 @@ import {
   FaBalanceScale,
   FaUserTie,
 } from "react-icons/fa";
+import { Link } from "react-router-dom";
+import { FaArrowLeft } from "react-icons/fa";
 
 import Container from "../Common/Container";
 import PrimaryButton from "../Common/PrimaryButton";
@@ -56,7 +58,6 @@ function Hero() {
             "
           >
             <FaBalanceScale />
-
             Trusted Legal Excellence Since 2010
           </div>
 
@@ -150,6 +151,28 @@ function Hero() {
               </SecondaryButton>
             </div>
 
+            {/* Khula Landing Page Link */}
+
+            <div className="mt-6">
+              <Link
+                to="/"
+                className="
+      inline-flex
+      items-center
+      gap-2
+      font-medium
+      text-secondary
+      transition-all
+      duration-300
+      hover:gap-3
+      hover:text-primary
+    "
+              >
+                Looking for Khula & Family Law Services?
+                <FaArrowLeft />
+              </Link>
+            </div>
+
             {/* Trust Cards */}
 
             <div className="mt-14 flex flex-wrap gap-7">
@@ -159,13 +182,9 @@ function Hero() {
                 </div>
 
                 <div>
-                  <h4 className="font-semibold text-primary">
-                    Confidential
-                  </h4>
+                  <h4 className="font-semibold text-primary">Confidential</h4>
 
-                  <p className="text-sm text-gray-500">
-                    Private Consultations
-                  </p>
+                  <p className="text-sm text-gray-500">Private Consultations</p>
                 </div>
               </div>
 
@@ -175,13 +194,9 @@ function Hero() {
                 </div>
 
                 <div>
-                  <h4 className="font-semibold text-primary">
-                    Experienced
-                  </h4>
+                  <h4 className="font-semibold text-primary">Experienced</h4>
 
-                  <p className="text-sm text-gray-500">
-                    Dedicated Legal Team
-                  </p>
+                  <p className="text-sm text-gray-500">Dedicated Legal Team</p>
                 </div>
               </div>
             </div>
